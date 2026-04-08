@@ -1,0 +1,122 @@
+# -------------------
+# OS / SYSTEM FILES
+# -------------------
+.DS_Store
+Thumbs.db
+
+# -------------------
+# ENVIRONMENT FILES
+# -------------------
+.env
+.env.*
+!.env.example   # <--- Keep env example file
+
+# -------------------
+# PYTHON
+# -------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.pdb
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Byte-compiled
+*.so
+
+# Packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# -------------------
+# LOGS
+# -------------------
+*.log
+logs/
+*.out
+
+# -------------------
+# PYTEST / COVERAGE
+# -------------------
+.pytest_cache/
+.coverage
+htmlcov/
+
+# -------------------
+# MYPY & TYPE CHECKERS
+# -------------------
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# -------------------
+# JUPYTER
+# -------------------
+.ipynb_checkpoints
+
+# -------------------
+# FASTAPI / Uvicorn
+# -------------------
+*.sqlite3
+*.db
+
+# -------------------
+# CACHE & TEMP
+# -------------------
+tmp/
+temp/
+.cache/
+
+# -------------------
+# VS CODE
+# -------------------
+.vscode/
+
+# -------------------
+# PYCHARM
+# -------------------
+.idea/
+*.iml
+
+# -------------------
+# OTHER EDITORS
+# -------------------
+# Sublime
+*.sublime-workspace
+*.sublime-project
+
+# Vim
+*.swp
+*.swo
+
+# Emacs
+*~
+\#*\#
+
+# -------------------
+# NODE (if using frontend)
+# -------------------
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# -------------------
+# DOCKER
+# -------------------
+docker-compose.override.yml
+
+# -------------------
+# IMPORTANT PROJECT FILES (Keep)
+# -------------------
+!requirements.txt
+!README.md
+!pyproject.toml
+!alembic.ini
+!alembic/            # keep migrations if using alembic
