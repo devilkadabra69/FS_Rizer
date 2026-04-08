@@ -7,9 +7,8 @@ Thumbs.db
 # -------------------
 # ENVIRONMENT FILES
 # -------------------
-.env
-!.env.example   # <--- Keep env example file
-.env.*
+.env.dev
+.env.prod
 
 # -------------------
 # PYTHON
